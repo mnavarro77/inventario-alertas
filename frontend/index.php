@@ -34,8 +34,24 @@
                         <input type="number" min="1" id="cantidad" placeholder="Ej. 10" required />
                     </label>
                     <label>
+                        Fecha de Elaboración
+                        <input type="date" id="fechaElaboracion" />
+                    </label>
+                    <label>
                         Vencimiento
                         <input type="date" id="vencimiento" required />
+                    </label>
+                    <label>
+                        Valor Neto
+                        <input type="number" min="1" id="valorNeto" placeholder="Ej. 10000" required />
+                    </label>
+                    <label>
+                        IVA/Impuestos(%)
+                        <input type="number" min="0" id="impuesto" placeholder="Ej. 19" value="19" required />
+                    </label>
+                    <label>
+                        Valor Final
+                        <input type="text" id="valorFinal" readonly placeholder="Se calcula solo">
                     </label>
                     <label>
                         Stock mínimo crítico
@@ -90,7 +106,9 @@
                             <tr>
                                 <th>Nombre</th>
                                 <th>Cantidad</th>
-                                <th>Fecha</th>
+                                <th>Vencimiento</th>
+                                <th>Elaboración</th>
+                                <th>Valor Final</th>
                                 <th>Estado</th>
                                 <th>Acciones</th>
                             </tr>
